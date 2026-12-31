@@ -1,6 +1,6 @@
 module github.com/wisdom-oss/service-consumers
 
-go 1.21.1
+go 1.25.0
 
 require (
 	github.com/blockloop/scan/v2 v2.5.0
@@ -22,5 +22,5 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/wisdom-oss/microservice-utils v1.0.0 // indirect
 	golang.org/x/sys v0.12.0 // indirect
-	golang.org/x/text v0.12.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
